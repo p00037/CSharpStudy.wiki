@@ -16,8 +16,10 @@
 * [リーダブルコード](https://www.amazon.co.jp/%E3%83%AA%E3%83%BC%E3%83%80%E3%83%96%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%89-%E2%80%95%E3%82%88%E3%82%8A%E8%89%AF%E3%81%84%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%9F%E3%82%81%E3%81%AE%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%A7%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF-Theory-practice-Boswell/dp/4873115655/ref=sr_1_1?adgrpid=52747835709&dib=eyJ2IjoiMSJ9.wR-JBaDaQmNPVq6UR7vjZ1gbrdQYuE9JimQHnQmUJon3EKHrc9ppRA3MO8lareCvCIqDGN46Nad9jiJwX1waAtIlGHEB4Ui4m4r3Kc7Y89B35oASFTAmTMJf1k5FTQG4_55tyy6N6yhKtiWlkd9Kj68FSmTK8k2GeC4ll03H4DKcGl-c-Q7Xbzy0stJgv8bH8Gbzk7BlrjJISEZhxs1H0WQ0RsFL4-0J4z_ogR_7WtlCjPLy7XqlYzL2oA3_MYDIJxrinod2iv2_rRpWCN3TWHgcblfD8KVsWEr23CztVE4.rjisnRHtc29nGN7kQY0tsxlIo29XyJJvfKFEN2yvJm4&dib_tag=se&hvadid=679002720370&hvdev=c&hvlocphy=9192375&hvnetw=g&hvqmt=e&hvrand=15295703914245002267&hvtargid=kwd-334307148361&hydadcr=16038_13711627&jp-ad-ap=0&keywords=%E3%83%AA%E3%83%BC%E3%83%80%E3%83%96%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%89&mcid=c68767f7579a3fc2b3bd4150e559aba3&qid=1748175260&sr=8-1)
 #### 中級
 * [良いコード／悪いコードで学ぶ設計入門](https://www.amazon.co.jp/dp/4297146223/ref=sspa_dk_detail_2?psc=1&pd_rd_i=4297146223&pd_rd_w=yfAe1&content-id=amzn1.sym.f293be60-50b7-49bc-95e8-931faf86ed1e&pf_rd_p=f293be60-50b7-49bc-95e8-931faf86ed1e&pf_rd_r=J6G6S6H9V3SN3HKSB6XF&pd_rd_wg=dywPh&pd_rd_r=ce771dd9-7d63-474b-b4b9-08fc24e1899a&s=books&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw)
+* [Clean Code アジャイルソフトウェア達人の技](https://www.amazon.co.jp/Clean-Code-%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%81%94%E4%BA%BA%E3%81%AE%E6%8A%80-Robert-C-Martin/dp/4048930591)
+* []()
 #### 上級
-
+* [Clean Architecture 達人に学ぶソフトウェアの構造と設計](https://www.amazon.co.jp/Clean-Architecture-%E9%81%94%E4%BA%BA%E3%81%AB%E5%AD%A6%E3%81%B6%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E6%A7%8B%E9%80%A0%E3%81%A8%E8%A8%AD%E8%A8%88-Robert-C-Martin/dp/4048930656/ref=pd_lpo_d_sccl_1/356-3035231-4235129?pd_rd_w=2C8Es&content-id=amzn1.sym.855d8f70-df76-4181-80b0-56e48ae3bb9b&pf_rd_p=855d8f70-df76-4181-80b0-56e48ae3bb9b&pf_rd_r=EXTBK6V1VNPV0DQ9DMSA&pd_rd_wg=kRoAn&pd_rd_r=059f3120-2db0-468c-b879-0e4e7f97f346&pd_rd_i=4048930656&psc=1)
 
 ### 動画
 #### 
