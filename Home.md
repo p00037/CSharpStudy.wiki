@@ -7,6 +7,9 @@
 
 * [Effective C# 6.0/7.0](https://www.amazon.co.jp/Effective-6-0-7-0-Bill-Wagner/dp/4798153869/ref=asc_df_4798153869?mcid=959b348c5ead3ade8b4c349917a7f79c&th=1&psc=1&tag=jpgo-22&linkCode=df0&hvadid=707442440817&hvpos=&hvnetw=g&hvrand=8309053639260558671&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9192375&hvtargid=pla-526880563671&psc=1&gad_source=1)
 
+#### 上級
+[.NETのクラスライブラリ設計](https://www.amazon.co.jp/NET%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E8%A8%AD%E8%A8%88-%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88%E9%96%A2%E9%80%A3%E6%9B%B8-Krzysztof-Cwalina%E3%80%81Jeremy-Barton%E3%80%81Brad/dp/4296080040)
+
 #### ASP.NET core
 * [独習ASP.NET Core](https://www.amazon.co.jp/%E7%8B%AC%E7%BF%92ASP-NET-Core-%E5%B1%B1%E7%94%B0-%E7%A5%A5%E5%AF%9B/dp/4798180556)
 * [プログラミングASP.NET Core ](https://www.amazon.co.jp/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0ASP-NET-Core-%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88%E9%96%A2%E9%80%A3%E6%9B%B8-Dino-Esposito/dp/4822253805/ref=pd_sbs_d_sccl_3_10/356-3035231-4235129?pd_rd_w=l14Sr&content-id=amzn1.sym.13eb81e1-7d13-4eb9-803d-fea9198bc9c1&pf_rd_p=13eb81e1-7d13-4eb9-803d-fea9198bc9c1&pf_rd_r=3K9ES5GM255FW8TKHZYG&pd_rd_wg=tQRI7&pd_rd_r=4def02b7-be5b-447b-a0fb-124cc305943c&pd_rd_i=4822253805&psc=1)
