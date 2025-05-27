@@ -36,3 +36,5 @@
 1. [C#で最初に身に着けるべき30の文法](https://www.udemy.com/course/cskihonnoki/)
 1. [C#文法：C#でラムダ式を書く方法Part1【基礎編】](https://www.udemy.com/course/lambda01/?couponCode=KEEPLEARNING)
 1. [C#文法：C#でラムダ式を書く方法Part2【LINQのクエリ構文とラムダ式マスター編】](https://www.udemy.com/course/lambda02/?couponCode=KEEPLEARNING)
+1. [C#文法：C#で非同期プログラミングをする方法](https://www.udemy.com/course/cs-asyncawait-1/?couponCode=KEEPLEARNING)
+1. [C#文法：ジェネリック](https://www.udemy.com/course/generics/?couponCode=KEEPLEARNING)
