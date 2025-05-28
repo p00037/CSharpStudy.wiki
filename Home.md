@@ -39,6 +39,9 @@
 1. [C#文法：C#でラムダ式を書く方法Part2【LINQのクエリ構文とラムダ式マスター編】](https://www.udemy.com/course/lambda02/?couponCode=KEEPLEARNING)
 1. [C#文法：C#で非同期プログラミングをする方法](https://www.udemy.com/course/cs-asyncawait-1/?couponCode=KEEPLEARNING)
 1. [C#文法：ジェネリック](https://www.udemy.com/course/generics/?couponCode=KEEPLEARNING)
+1. [C#とSQLServerを繋いでデータを操作する4つの方法](https://www.udemy.com/course/cs_sqlserver1/?couponCode=ST19MT280525G2)
+1. [C#のコーディングルール：スタイルコップアナライザーを使ってチーム全員が同じコードを書く方法](https://www.udemy.com/course/cs_coding_rules/?kw=C%23%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC&src=sac&couponCode=ST19MT280525G2)
+1. []()
 
 #### Microsoft Learn 
 * [言語統合クエリ (LINQ) と IEnumerable](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/language-integrated-query-linq-and-ienumerable-csharp-for-beginners)
