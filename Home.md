@@ -32,9 +32,17 @@
 * [Clean Architecture 達人に学ぶソフトウェアの構造と設計](https://www.amazon.co.jp/Clean-Architecture-%E9%81%94%E4%BA%BA%E3%81%AB%E5%AD%A6%E3%81%B6%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E6%A7%8B%E9%80%A0%E3%81%A8%E8%A8%AD%E8%A8%88-Robert-C-Martin/dp/4048930656/ref=pd_lpo_d_sccl_1/356-3035231-4235129?pd_rd_w=2C8Es&content-id=amzn1.sym.855d8f70-df76-4181-80b0-56e48ae3bb9b&pf_rd_p=855d8f70-df76-4181-80b0-56e48ae3bb9b&pf_rd_r=EXTBK6V1VNPV0DQ9DMSA&pd_rd_wg=kRoAn&pd_rd_r=059f3120-2db0-468c-b879-0e4e7f97f346&pd_rd_i=4048930656&psc=1)
 
 ## 動画
+#### Udemy
 0. [Udemyサクセスマップ](https://peacockanderson.com/successmap/)
 1. [C#で最初に身に着けるべき30の文法](https://www.udemy.com/course/cskihonnoki/)
 1. [C#文法：C#でラムダ式を書く方法Part1【基礎編】](https://www.udemy.com/course/lambda01/?couponCode=KEEPLEARNING)
 1. [C#文法：C#でラムダ式を書く方法Part2【LINQのクエリ構文とラムダ式マスター編】](https://www.udemy.com/course/lambda02/?couponCode=KEEPLEARNING)
 1. [C#文法：C#で非同期プログラミングをする方法](https://www.udemy.com/course/cs-asyncawait-1/?couponCode=KEEPLEARNING)
 1. [C#文法：ジェネリック](https://www.udemy.com/course/generics/?couponCode=KEEPLEARNING)
+
+#### Microsoft Learn 
+* [言語統合クエリ (LINQ) と IEnumerable](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/language-integrated-query-linq-and-ienumerable-csharp-for-beginners)
+* [LINQ クエリ式の From、Where、Orderby、Select](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/linq-query-expressions-from-where-orderby-and-select-csharp-for-beginners)
+* [LINQ メソッドの構文とクエリ](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/linq-method-syntax-vs-query-csharp-for-beginners)
+* [オブジェクト指向プログラミング (OOP) ](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/object-oriented-programming-oop-csharp-for-beginners)
+* [派生クラスまたは抽象クラスを含む OOP、オーバーライド](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/oop-with-derived-or-abstract-classes-overrides-ienumerable-csharp-for-beginners)
