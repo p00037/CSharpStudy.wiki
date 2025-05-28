@@ -41,7 +41,13 @@
 1. [C#文法：ジェネリック](https://www.udemy.com/course/generics/?couponCode=KEEPLEARNING)
 1. [C#とSQLServerを繋いでデータを操作する4つの方法](https://www.udemy.com/course/cs_sqlserver1/?couponCode=ST19MT280525G2)
 1. [C#のコーディングルール：スタイルコップアナライザーを使ってチーム全員が同じコードを書く方法](https://www.udemy.com/course/cs_coding_rules/?kw=C%23%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC&src=sac&couponCode=ST19MT280525G2)
-1. []()
+1. [リーダブルコード：C#で読みやすいコードを書く50の方法](https://www.udemy.com/course/readable_code/?couponCode=ST19MT280525G2)
+1. [C#でオブジェクト指向をする方法](https://www.udemy.com/course/object-1/?kw=C%23%E3%81%A7%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91%E3%82%92%E3%81%99%E3%82%8B%E6%96%B9&src=sac&couponCode=ST19MT280525G2)
+1. [C#でテスト駆動開発【TDD】をする方法](https://www.udemy.com/course/cs-tdd01/?couponCode=ST19MT280525G2)
+1. [オブジェクト指向の原則１：単一責務の原則とオープンクローズドの原則](https://www.udemy.com/course/objectfive1/?couponCode=ST19MT280525G2)
+1. [オブジェクト指向の原則２：リスコフの置換原則と継承以外の解決方法](https://www.udemy.com/course/objectfive2/?couponCode=ST19MT280525G2)
+1. [オブジェクト指向の原則３：依存関係逆転の原則とインタフェース分離の原則](https://www.udemy.com/course/objectfive3/?couponCode=ST19MT280525G2)
+
 
 #### Microsoft Learn 
 * [言語統合クエリ (LINQ) と IEnumerable](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/language-integrated-query-linq-and-ienumerable-csharp-for-beginners)
