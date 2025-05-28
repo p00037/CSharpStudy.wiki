@@ -47,7 +47,9 @@
 1. [オブジェクト指向の原則１：単一責務の原則とオープンクローズドの原則](https://www.udemy.com/course/objectfive1/?couponCode=ST19MT280525G2)
 1. [オブジェクト指向の原則２：リスコフの置換原則と継承以外の解決方法](https://www.udemy.com/course/objectfive2/?couponCode=ST19MT280525G2)
 1. [オブジェクト指向の原則３：依存関係逆転の原則とインタフェース分離の原則](https://www.udemy.com/course/objectfive3/?couponCode=ST19MT280525G2)
-
+1. [C#でドメイン駆動開発パート１【C#でドメイン駆動開発とテスト駆動開発を使って保守性の高いプログラミングをする方法】](https://www.udemy.com/course/domain-1/?kw=C%23%E3%81%A7%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E3%83%91%E3%83%BC%E3%83%88%EF%BC%91&src=sac&couponCode=ST19MT280525G2)
+1. [C#でドメイン駆動開発 パート２](https://www.udemy.com/course/domain-2/?couponCode=ST19MT280525G2)
+1. [C#でドメイン駆動開発パート４【EntityFrameworkCore+DDD】](https://www.udemy.com/course/efcoreddd/?couponCode=ST19MT280525G2)
 
 #### Microsoft Learn 
 * [言語統合クエリ (LINQ) と IEnumerable](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/language-integrated-query-linq-and-ienumerable-csharp-for-beginners)
