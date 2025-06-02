@@ -57,3 +57,5 @@
 * [LINQ メソッドの構文とクエリ](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/linq-method-syntax-vs-query-csharp-for-beginners)
 * [オブジェクト指向プログラミング (OOP) ](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/object-oriented-programming-oop-csharp-for-beginners)
 * [派生クラスまたは抽象クラスを含む OOP、オーバーライド](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/oop-with-derived-or-abstract-classes-overrides-ienumerable-csharp-for-beginners)
+
+## [技術レベル](技術レベル)
