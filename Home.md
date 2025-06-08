@@ -59,3 +59,5 @@
 * [派生クラスまたは抽象クラスを含む OOP、オーバーライド](https://learn.microsoft.com/ja-jp/shows/csharp-for-beginners/oop-with-derived-or-abstract-classes-overrides-ienumerable-csharp-for-beginners)
 
 ## [技術レベル](技術レベル)
+
+## [その他個人資料](その他個人資料)
